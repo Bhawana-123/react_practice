@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "ClientA", "company": "Alpha Corp", "email": "clienta@alpha.com" },
+  { "id": 2, "name": "ClientB", "company": "Beta Inc", "email": "clientb@beta.com" },
+  { "id": 3, "name": "ClientC", "company": "Gamma LLC", "email": "clientc@gamma.com" },
+  { "id": 4, "name": "ClientD", "company": "Delta Ltd", "email": "clientd@delta.com" }
+]

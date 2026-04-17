@@ -1,0 +1,6 @@
+[
+  { "id": 1, "clientId": 1, "clientName": "ClientA", "status": "pending", "date": "2026-04-17", "assignmentDate": "", "documents": [], "notes": "Initial onboarding" },
+  { "id": 2, "clientId": 2, "clientName": "ClientB", "status": "pending", "date": "2026-04-16", "assignmentDate": "", "documents": [], "notes": "Tax filing complete" },
+  { "id": 3, "clientId": 3, "clientName": "ClientC", "status": "pending", "date": "2026-04-15", "assignmentDate": "", "documents": [], "notes": "Awaiting documents" },
+  { "id": 4, "clientId": 4, "clientName": "ClientD", "status": "pending", "date": "2026-04-14", "assignmentDate": "", "documents": [], "notes": "Under review" }
+]

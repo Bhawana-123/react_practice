@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Alice Johnson", "email": "alice@company.com", "department": "Operations", "clientId": null, "status": "pending", "assignmentDate": null },
+  { "id": 2, "name": "Bob Smith", "email": "bob@company.com", "department": "Finance", "clientId": null, "status": "pending", "assignmentDate": null },
+  { "id": 3, "name": "Carol Davis", "email": "carol@company.com", "department": "HR", "clientId": null, "status": "pending", "assignmentDate": null },
+  { "id": 4, "name": "David Lee", "email": "david@company.com", "department": "IT", "clientId": null, "status": "pending", "assignmentDate": null }
+]
